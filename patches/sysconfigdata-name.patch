@@ -28,7 +28,7 @@ index dd89daa..2300a41 100644
  
  
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 819cf48..46def7d 100644
+index 3dd716c..7844816 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
 @@ -2909,8 +2909,10 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
