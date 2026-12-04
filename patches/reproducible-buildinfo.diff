@@ -7,7 +7,7 @@ Subject: reproducible-buildinfo
  1 file changed, 3 insertions(+), 1 deletion(-)
 
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 8eff579..3dd716c 100644
+index 2a31367..ac4dc85 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
 @@ -1957,7 +1957,9 @@ Modules/getbuildinfo_bootstrap.o: $(PARSER_OBJS) \
