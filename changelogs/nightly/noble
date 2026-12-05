@@ -1,3 +1,9 @@
+python3.16 (3.16.0~a2-386-g7d6e165ae7-1+noble1) noble; urgency=medium
+
+  * Update to v3.16.0a2-386-g7d6e165ae7.
+
+ -- Anthony Sottile (deadsnakes) <asottile+deadsnakes@umich.edu>  Sat, 05 Dec 2026 17:31:48 +0000
+
 python3.16 (3.16.0~a2-374-g11a14db306-1+noble1) noble; urgency=medium
 
   * Update to v3.16.0a2-374-g11a14db306.
