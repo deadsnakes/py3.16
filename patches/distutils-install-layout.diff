@@ -215,10 +215,10 @@ index 6afbe4c..d06d7af 100644
      VENV_LANDMARK = 'pyvenv.cfg'
      ZIP_LANDMARK = f'{platlibdir}/python{VERSION_MAJOR}{VERSION_MINOR}{ABI_THREAD}.zip'
 diff --git a/configure b/configure
-index d8d860b..d9d49ba 100755
+index 32e9d39..95cdb71 100755
 --- a/configure
 +++ b/configure
-@@ -29264,7 +29264,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
+@@ -29316,7 +29316,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
  fi
  
  # Check for --with-platlibdir
@@ -227,7 +227,7 @@ index d8d860b..d9d49ba 100755
  
  PLATLIBDIR="lib"  # XXX: We should probably calculate the defauly from libdir, if defined.
  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for --with-platlibdir" >&5
-@@ -29296,8 +29296,8 @@ fi
+@@ -29348,8 +29348,8 @@ fi
  
  
  
@@ -239,10 +239,10 @@ index d8d860b..d9d49ba 100755
  
  if test x$PLATFORM_TRIPLET = x; then
 diff --git a/configure.ac b/configure.ac
-index 11fd97a..77b53e2 100644
+index 3ce27d5..e4d6c5e 100644
 --- a/configure.ac
 +++ b/configure.ac
-@@ -7093,7 +7093,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
+@@ -7100,7 +7100,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
  fi
  
  # Check for --with-platlibdir
@@ -251,7 +251,7 @@ index 11fd97a..77b53e2 100644
  AC_SUBST([PLATLIBDIR])
  PLATLIBDIR="lib"  # XXX: We should probably calculate the defauly from libdir, if defined.
  AC_MSG_CHECKING([for --with-platlibdir])
-@@ -7119,8 +7119,8 @@ fi],
+@@ -7126,8 +7126,8 @@ fi],
  
  AC_SUBST([LIBDEST])
  AC_SUBST([BINLIBDEST])
