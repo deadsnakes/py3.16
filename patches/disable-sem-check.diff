@@ -9,7 +9,7 @@ Subject: disable-sem-check
  1 file changed, 22 insertions(+), 12 deletions(-)
 
 diff --git a/configure.ac b/configure.ac
-index 9f4af4e..843d914 100644
+index 4d46df2..4c34b13 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -6902,12 +6902,17 @@ AC_CACHE_CHECK([whether POSIX semaphores are enabled], [ac_cv_posix_semaphores_e
