@@ -13,7 +13,7 @@ Subject: distutils-install-layout
  7 files changed, 83 insertions(+), 28 deletions(-)
 
 diff --git a/Lib/pydoc.py b/Lib/pydoc.py
-index 56f535c..598de8a 100644
+index eed6238..c876633 100644
 --- a/Lib/pydoc.py
 +++ b/Lib/pydoc.py
 @@ -554,6 +554,7 @@ def _is_stdlib_module(self, object, basedir=None):
@@ -215,7 +215,7 @@ index 6afbe4c..d06d7af 100644
      VENV_LANDMARK = 'pyvenv.cfg'
      ZIP_LANDMARK = f'{platlibdir}/python{VERSION_MAJOR}{VERSION_MINOR}{ABI_THREAD}.zip'
 diff --git a/configure b/configure
-index 176763d..ad7c98f 100755
+index 4e2ef25..2dcb3bf 100755
 --- a/configure
 +++ b/configure
 @@ -29321,7 +29321,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
@@ -239,7 +239,7 @@ index 176763d..ad7c98f 100755
  
  if test x$PLATFORM_TRIPLET = x; then
 diff --git a/configure.ac b/configure.ac
-index 8c861c6..7554d07 100644
+index e23e9ff..db29f5c 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -7107,7 +7107,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
