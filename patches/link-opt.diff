@@ -9,7 +9,7 @@ Subject: link-opt
  1 file changed, 3 insertions(+), 3 deletions(-)
 
 diff --git a/configure.ac b/configure.ac
-index db29f5c..d94ec78 100644
+index 4f74e2b..18546d8 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -3952,8 +3952,8 @@ then
@@ -20,7 +20,7 @@ index db29f5c..d94ec78 100644
 -		LDCXXSHARED='$(CXX) -shared';;
 +		LDSHARED='$(CC) -shared -Wl,-O1 -Wl,-Bsymbolic-functions'
 +		LDCXXSHARED='$(CXX) -shared -Wl,-O1 -Wl,-Bsymbolic-functions';;
- 	FreeBSD*)
+ 	FreeBSD*|MidnightBSD*)
  		if [[ "`$CC -dM -E - </dev/null | grep __ELF__`" != "" ]]
  		then
 @@ -4044,7 +4044,7 @@ then

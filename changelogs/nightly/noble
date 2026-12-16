@@ -1,3 +1,9 @@
+python3.16 (3.16.0~a2-513-g241b647e95-1+noble1) noble; urgency=medium
+
+  * Update to v3.16.0a2-513-g241b647e95.
+
+ -- Anthony Sottile <asottile@umich.edu>  Wed, 16 Dec 2026 21:03:18 +0000
+
 python3.16 (3.16.0~a2-506-gb82c428c00-1+noble1) noble; urgency=medium
 
   * Update to v3.16.0a2-506-gb82c428c00.

@@ -74,7 +74,7 @@ index d763168..c1a317d 100644
              sitepackages.append(prefix)
              sitepackages.append(os.path.join(prefix, "Lib", "site-packages"))
 diff --git a/Lib/sysconfig/__init__.py b/Lib/sysconfig/__init__.py
-index aeb0a90..64aae90 100644
+index a18e8ef..c01657b 100644
 --- a/Lib/sysconfig/__init__.py
 +++ b/Lib/sysconfig/__init__.py
 @@ -30,8 +30,8 @@
@@ -215,7 +215,7 @@ index 6afbe4c..d06d7af 100644
      VENV_LANDMARK = 'pyvenv.cfg'
      ZIP_LANDMARK = f'{platlibdir}/python{VERSION_MAJOR}{VERSION_MINOR}{ABI_THREAD}.zip'
 diff --git a/configure b/configure
-index 4e2ef25..2dcb3bf 100755
+index 06cc598..c31b310 100755
 --- a/configure
 +++ b/configure
 @@ -29321,7 +29321,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
@@ -239,7 +239,7 @@ index 4e2ef25..2dcb3bf 100755
  
  if test x$PLATFORM_TRIPLET = x; then
 diff --git a/configure.ac b/configure.ac
-index e23e9ff..db29f5c 100644
+index 24eacb8..4f74e2b 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -7107,7 +7107,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
