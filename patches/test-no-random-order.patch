@@ -7,11 +7,11 @@ Subject: test-no-random-order
  1 file changed, 1 deletion(-)
 
 diff --git a/Lib/test/libregrtest/cmdline.py b/Lib/test/libregrtest/cmdline.py
-index 918cda6..f6d10ec 100644
+index 9886fe1..328fd06 100644
 --- a/Lib/test/libregrtest/cmdline.py
 +++ b/Lib/test/libregrtest/cmdline.py
-@@ -490,7 +490,6 @@ def _parse_args(args, **kwargs):
-         #   -j0 --randomize --fail-env-changed --rerun --slowest --verbose3
+@@ -493,7 +493,6 @@ def _parse_args(args, **kwargs):
+         #   --slowest --verbose3 --peak-memory-usage
          if ns.use_mp is None:
              ns.use_mp = 0
 -        ns.randomize = True
