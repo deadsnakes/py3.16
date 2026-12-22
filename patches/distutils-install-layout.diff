@@ -74,7 +74,7 @@ index d763168..c1a317d 100644
              sitepackages.append(prefix)
              sitepackages.append(os.path.join(prefix, "Lib", "site-packages"))
 diff --git a/Lib/sysconfig/__init__.py b/Lib/sysconfig/__init__.py
-index cb0bccd..20bfe74 100644
+index 9205ef9..fef7fc0 100644
 --- a/Lib/sysconfig/__init__.py
 +++ b/Lib/sysconfig/__init__.py
 @@ -30,8 +30,8 @@
