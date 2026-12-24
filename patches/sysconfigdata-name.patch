@@ -15,7 +15,7 @@ Forwarded: no
  3 files changed, 6 insertions(+), 4 deletions(-)
 
 diff --git a/Lib/sysconfig/__init__.py b/Lib/sysconfig/__init__.py
-index e58b820..3cf3b2f 100644
+index bb1f49f..0c8017d 100644
 --- a/Lib/sysconfig/__init__.py
 +++ b/Lib/sysconfig/__init__.py
 @@ -392,7 +392,7 @@ def _get_sysconfigdata_name():
@@ -28,10 +28,10 @@ index e58b820..3cf3b2f 100644
  
  
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index cbad35b..ae68673 100644
+index bb954c6..3a20051 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
-@@ -2900,8 +2900,10 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
+@@ -2902,8 +2902,10 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
  			esac; \
  		done; \
  	done
@@ -45,7 +45,7 @@ index cbad35b..ae68673 100644
  	$(INSTALL_DATA) $(srcdir)/LICENSE $(DESTDIR)$(LIBDEST)/LICENSE.txt
  	@ # If app store compliance has been configured, apply the patch to the
 diff --git a/configure.ac b/configure.ac
-index 84d6eb1..57371e4 100644
+index 100e3d9..6e20f48 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -170,7 +170,7 @@ AC_ARG_WITH([build-python],
