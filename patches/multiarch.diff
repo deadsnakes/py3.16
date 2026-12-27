@@ -25,7 +25,7 @@ index 749a261..bb1f49f 100644
      srcdir = _CONFIG_VARS.get('srcdir', _PROJECT_BASE)
      if os.name == 'posix':
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 7c48d65..8ab065b 100644
+index 6d70b0e..0659461 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
 @@ -2001,6 +2001,7 @@ Python/interpconfig.o: $(srcdir)/Python/interpconfig.c $(srcdir)/Python/config_c
