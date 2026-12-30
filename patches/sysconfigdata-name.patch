@@ -28,10 +28,10 @@ index 41c5ef4..1e01478 100644
  
  
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 6a91bd5..77a6beb 100644
+index b5d87a8..d1b1f54 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
-@@ -2903,8 +2903,10 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
+@@ -2913,8 +2913,10 @@ libinstall:	all $(srcdir)/Modules/xxmodule.c
  			esac; \
  		done; \
  	done
@@ -45,7 +45,7 @@ index 6a91bd5..77a6beb 100644
  	$(INSTALL_DATA) $(srcdir)/LICENSE $(DESTDIR)$(LIBDEST)/LICENSE.txt
  	@ # If app store compliance has been configured, apply the patch to the
 diff --git a/configure.ac b/configure.ac
-index 100e3d9..6e20f48 100644
+index 94d9db5..e9363bb 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -170,7 +170,7 @@ AC_ARG_WITH([build-python],
