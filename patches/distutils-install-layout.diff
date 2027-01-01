@@ -215,7 +215,7 @@ index 6afbe4c..d06d7af 100644
      VENV_LANDMARK = 'pyvenv.cfg'
      ZIP_LANDMARK = f'{platlibdir}/python{VERSION_MAJOR}{VERSION_MINOR}{ABI_THREAD}.zip'
 diff --git a/configure b/configure
-index f751f68..1987e91 100755
+index 08b227e..dea80dd 100755
 --- a/configure
 +++ b/configure
 @@ -29393,7 +29393,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
@@ -239,7 +239,7 @@ index f751f68..1987e91 100755
  
  if test x$PLATFORM_TRIPLET = x; then
 diff --git a/configure.ac b/configure.ac
-index e2d1a8b..8f57d46 100644
+index d07d25b..0f70c44 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -7122,7 +7122,7 @@ if test "$ac_sys_system" = "iOS" -o "$ac_sys_system" = "tvOS" -o "$ac_sys_system
